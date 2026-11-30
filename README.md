@@ -1,5 +1,7 @@
 # Catalog Reducer
 
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/taurgis)
+
 Catalog Reducer generates smaller, representative Salesforce B2C Commerce catalog datasets from large source XML files.
 
 It keeps product selection configurable, exposes a root oclif command for reduction workflows, writes derived inventory and pricebook XML outputs, and validates generated files against the bundled XSD schemas.
@@ -313,3 +315,9 @@ The reducer validates generated XML against the bundled schemas in `xsd/`.
 - The published package does not include the repository-local `config/`, `files/`, `tmp/`, `scripts/`, or `test/` directories.
 - The legacy `--project` / `-p` profile flag has been removed. Use `--config /path/to/file.json`.
 - Product selections are cached in a `.catalog-reducer-cache/` directory next to the source catalog XML file, keyed by the file's mtime/size and the effective config. The cache is invalidated automatically when either changes; delete the directory (or pass `--no-cache`) to force a fresh parse.
+
+## Support
+
+If Catalog Reducer is useful to you, you can buy me a coffee.
+
+[![Buy Me a Coffee](https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png)](https://buymeacoffee.com/taurgis)
